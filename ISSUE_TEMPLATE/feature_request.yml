@@ -1,0 +1,222 @@
+name: Feature Request
+description: Propose a new feature, improvement, or technical enhancement for a Bloject Labs project.
+title: "[Feature]: "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your interest in contributing to the development of Bloject Labs.
+
+        We welcome constructive proposals that improve functionality, accessibility, security, performance, and the practical value of our applications.
+
+        **Before submitting a proposal:**
+
+        - Review existing issues and feature requests to avoid duplication.
+        - Review the repository documentation and contribution guidelines.
+        - Ensure that the proposal is relevant to the affected project.
+
+        Submitting a feature request does not guarantee its implementation or inclusion in the development roadmap.
+
+  - type: input
+    id: application
+    attributes:
+      label: Affected Application or Component
+      description: Specify the application, repository, or component related to your proposal.
+      placeholder: Application or component name
+    validations:
+      required: true
+
+  - type: dropdown
+    id: feature-category
+    attributes:
+      label: Feature Category
+      description: Select the category that best describes your proposal.
+      multiple: true
+      options:
+        - New functionality
+        - Existing functionality improvement
+        - User interface and user experience
+        - Blockchain integration
+        - Wallet integration
+        - Smart contract functionality
+        - API and infrastructure
+        - Performance and scalability
+        - Accessibility
+        - Security enhancement
+        - Developer tools
+        - Documentation
+        - Interoperability
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Current Limitation
+      description: Describe the problem, limitation, or opportunity that motivates your proposal.
+      placeholder: Explain why this feature or improvement is needed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed Solution
+      description: Provide a clear and detailed description of the proposed feature or improvement.
+      placeholder: Explain how the proposed functionality should work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-benefits
+    attributes:
+      label: Expected Benefits
+      description: Explain how the proposal would benefit users, developers, or the Bloject ecosystem.
+      placeholder: Describe the practical value and expected improvements.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: target-audience
+    attributes:
+      label: Target Audience
+      description: Identify the users who would primarily benefit from this proposal.
+      multiple: true
+      options:
+        - General users
+        - Web3 users
+        - Developers
+        - Application administrators
+        - Businesses and organizations
+        - Community members
+        - Other
+    validations:
+      required: false
+
+  - type: textarea
+    id: use-cases
+    attributes:
+      label: Practical Use Cases
+      description: Provide examples of how the proposed functionality could be used in real-world scenarios.
+      placeholder: Describe one or more practical use cases.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative Solutions
+      description: Describe alternative approaches or existing solutions that you have considered.
+    validations:
+      required: false
+
+  - type: textarea
+    id: technical-considerations
+    attributes:
+      label: Technical Considerations
+      description: Include relevant technical requirements, dependencies, architecture considerations, or implementation suggestions.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: blockchain-integration
+    attributes:
+      label: Blockchain Integration
+      description: Indicate whether the proposed functionality involves blockchain technology.
+      options:
+        - Blockchain integration required
+        - Blockchain integration optional
+        - No blockchain integration required
+        - Further technical evaluation needed
+    validations:
+      required: false
+
+  - type: textarea
+    id: security-considerations
+    attributes:
+      label: Security and Privacy Considerations
+      description: Describe any general security, privacy, digital asset, or data protection considerations.
+      placeholder: Do not include confidential information or details of unresolved vulnerabilities.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: compatibility
+    attributes:
+      label: Compatibility Impact
+      description: Indicate whether the proposed feature may affect existing functionality or integrations.
+      options:
+        - No expected compatibility impact
+        - May require changes to existing functionality
+        - May introduce breaking changes
+        - Further technical evaluation needed
+    validations:
+      required: false
+
+  - type: textarea
+    id: supporting-material
+    attributes:
+      label: Supporting Materials
+      description: Provide relevant references, diagrams, mockups, screenshots, or technical documentation.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: contribution-interest
+    attributes:
+      label: Contribution Interest
+      description: Would you be interested in contributing to the implementation of this proposal?
+      options:
+        - Yes, I would like to contribute
+        - Yes, depending on the technical requirements
+        - No, I am submitting a proposal only
+        - Not sure
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Information
+      description: Provide any additional context that may assist the maintainers in evaluating this proposal.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Submission Checklist
+      description: Please confirm the following before submitting your proposal.
+      options:
+        - label: I have reviewed existing issues to avoid duplicate proposals.
+          required: true
+        - label: I have provided relevant and accurate information.
+          required: true
+        - label: My proposal does not contain confidential information, credentials, private keys, or recovery phrases.
+          required: true
+        - label: I understand that submitting a proposal does not guarantee its implementation.
+          required: true
+
+  - type: checkboxes
+    id: community-standards
+    attributes:
+      label: Community and Contribution Standards
+      description: |
+        Please review our [Code of Conduct](https://github.com/blojectlabs/.github/blob/main/CODE_OF_CONDUCT.md) and [Contribution Guidelines](https://github.com/blojectlabs/.github/blob/main/CONTRIBUTING.md).
+      options:
+        - label: I agree to follow the Bloject Labs Code of Conduct and applicable contribution guidelines.
+          required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        **Security Notice**
+
+        Potential security vulnerabilities must be reported privately in accordance with our [Security Policy](https://github.com/blojectlabs/.github/blob/main/SECURITY.md).
+
+        All proposals are subject to technical evaluation, development priorities, resource availability, and approval by authorized maintainers.
+
+        ---
