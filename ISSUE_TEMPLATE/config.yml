@@ -1,0 +1,23 @@
+
+# Bloject Labs - Default Issue Configuration
+# Beyond blockchain | Real-world solutions
+# https://bloject.com
+
+blank_issues_enabled: false
+
+contact_links:
+  - name: Official Support
+    url: https://bloject.com/support
+    about: Contact our official support channel for technical assistance, application-related inquiries, and general questions.
+
+  - name: Security Vulnerability Reporting
+    url: https://github.com/blojectlabs/.github/blob/main/SECURITY.md
+    about: Report potential security vulnerabilities privately in accordance with our responsible disclosure policy.
+
+  - name: Contribution Guidelines
+    url: https://github.com/blojectlabs/.github/blob/main/CONTRIBUTING.md
+    about: Review our development standards, contribution requirements, and technical collaboration guidelines.
+
+  - name: Official Website
+    url: https://bloject.com
+    about: Explore official information about Bloject, its ecosystem, applications, documentation, and development roadmap.
