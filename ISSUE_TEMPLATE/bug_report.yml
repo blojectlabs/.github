@@ -1,0 +1,201 @@
+
+name: Bug Report
+description: Report a reproducible bug or unexpected behavior in a Bloject Labs project.
+title: "[Bug]: "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report an issue.
+
+        Please provide accurate and detailed information to help us investigate and reproduce the reported behavior.
+
+        **Before submitting a report:**
+
+        - Review existing issues to avoid duplicate reports.
+        - Review the repository documentation.
+        - Ensure that the issue is related to the affected project.
+
+        **Do not report security vulnerabilities publicly.** Please follow our [Security Policy](https://github.com/blojectlabs/.github/blob/main/SECURITY.md).
+
+  - type: input
+    id: application
+    attributes:
+      label: Affected Application or Component
+      description: Specify the application, repository, or component affected by the issue.
+      placeholder: Application or component name
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Provide a clear and detailed description of the issue.
+      placeholder: Describe the problem you encountered.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Provide the steps required to reproduce the issue.
+      placeholder: |
+        1. Open the application.
+        2. Navigate to the affected functionality.
+        3. Perform the relevant action.
+        4. Observe the reported behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+      description: Describe what you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual Behavior
+      description: Describe what actually happened.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Application Version
+      description: Specify the affected version, release, or commit, if known.
+      placeholder: Version, release, or commit identifier
+    validations:
+      required: false
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating System
+      description: Select the operating system where the issue occurred.
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Android
+        - iOS
+        - Other
+        - Not applicable
+    validations:
+      required: false
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and Version
+      description: Specify the browser and version, if applicable.
+      placeholder: Browser name and version
+    validations:
+      required: false
+
+  - type: dropdown
+    id: blockchain-network
+    attributes:
+      label: Blockchain Environment
+      description: Select the blockchain environment involved, if applicable.
+      options:
+        - Mainnet
+        - Testnet
+        - Devnet
+        - Local development environment
+        - Other
+        - Not applicable
+    validations:
+      required: false
+
+  - type: textarea
+    id: technical-environment
+    attributes:
+      label: Additional Environment Information
+      description: Provide relevant technical information about the affected environment.
+      placeholder: Wallet provider, runtime, dependencies, network, or configuration details.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Reproduction Frequency
+      description: How frequently does the issue occur?
+      options:
+        - Always
+        - Frequently
+        - Occasionally
+        - Only once
+        - Unknown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      description: Select the option that best describes the impact of the issue.
+      options:
+        - Critical - Application is unusable
+        - High - Major functionality is affected
+        - Medium - Functionality is partially affected
+        - Low - Minor issue or visual inconsistency
+        - Unknown
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs and Error Messages
+      description: Include relevant technical logs or error messages. Remove all sensitive information before submitting.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots and Supporting Evidence
+      description: Attach relevant screenshots or other non-sensitive supporting evidence.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Information
+      description: Provide any additional information that may help investigate the issue.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Submission Checklist
+      description: Please confirm the following before submitting your report.
+      options:
+        - label: I have checked existing issues to avoid duplicate reports.
+          required: true
+        - label: I have provided accurate and relevant information.
+          required: true
+        - label: This report does not contain private keys, recovery phrases, credentials, or confidential information.
+          required: true
+        - label: This report does not publicly disclose a security vulnerability.
+          required: true
+        - label: I agree to follow the Bloject Labs Code of Conduct.
+          required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        ---
